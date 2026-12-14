@@ -22,7 +22,7 @@ gmail send --to colleague@company.com --subject "Update" --body "**Done!**"
 
 ### Requirements
 
-- Python 3.13+
+- Python 3.15+
 - [uv](https://github.com/astral-sh/uv) package manager
 
 ### Install

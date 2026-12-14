@@ -22,7 +22,7 @@ Follow-up TODOs: None
 
 ### I. Modern Python Stack
 
-All code MUST use Python 3.13+ with type hints throughout. The project uses uv as the sole
+All code MUST use Python 3.15+ with type hints throughout. The project uses uv as the sole
 package manager and build tool. Dependencies MUST be from the Astral ecosystem where available
 (ruff for linting/formatting, uv for package management). No legacy tools (pip, setuptools,
 poetry) are permitted in the development workflow.
@@ -70,7 +70,7 @@ feature-bloated application.
 ## Technology Stack
 
 **Required versions and tools**:
-- Python 3.13+ (required)
+- Python 3.15+ (required)
 - uv for package management and virtual environment
 - ruff for linting and formatting
 - pytest for testing

@@ -145,7 +145,7 @@ def load_credentials(account: str | None = None) -> Credentials | None:
             scopes=creds_data.get("scopes", []),
             expiry=expiry,
         )
-    except (json.JSONDecodeError, KeyError):
+    except json.JSONDecodeError, KeyError:
         return None
 
 

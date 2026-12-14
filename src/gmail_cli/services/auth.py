@@ -157,7 +157,7 @@ def get_credentials(account: str | None = None) -> Credentials | None:
     if account is None:
         try:
             account = resolve_account()
-        except (AccountNotFoundError, NoAccountConfiguredError):
+        except AccountNotFoundError, NoAccountConfiguredError:
             return None
 
     credentials = load_credentials(account=account)
@@ -213,7 +213,7 @@ def refresh_credentials(account: str | None = None) -> bool:
     if account is None:
         try:
             account = resolve_account()
-        except (AccountNotFoundError, NoAccountConfiguredError):
+        except AccountNotFoundError, NoAccountConfiguredError:
             return False
 
     credentials = load_credentials(account=account)
@@ -245,7 +245,7 @@ def get_user_email(account: str | None = None) -> str | None:
     # Resolve and return the default/first account
     try:
         return resolve_account()
-    except (AccountNotFoundError, NoAccountConfiguredError):
+    except AccountNotFoundError, NoAccountConfiguredError:
         return None
 
 
@@ -261,7 +261,7 @@ def get_token_expiry(account: str | None = None) -> str | None:
     if account is None:
         try:
             account = resolve_account()
-        except (AccountNotFoundError, NoAccountConfiguredError):
+        except AccountNotFoundError, NoAccountConfiguredError:
             return None
 
     credentials = load_credentials(account=account)
@@ -295,5 +295,5 @@ def logout(account: str | None = None, all_accounts: bool = False) -> list[str]:
         default = resolve_account()
         delete_credentials(account=default)
         return [default]
-    except (AccountNotFoundError, NoAccountConfiguredError):
+    except AccountNotFoundError, NoAccountConfiguredError:
         return []
