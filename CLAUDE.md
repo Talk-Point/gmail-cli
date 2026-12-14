@@ -16,6 +16,7 @@ tests/
 ## Commands
 
 ```bash
+uv sync --all-extras --dev   # ruff/pytest live in the dev extra
 uv run ruff check src/ tests/
 uv run ruff format --check src/ tests/
 uv run pytest tests/
