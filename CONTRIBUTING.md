@@ -52,7 +52,7 @@ gmail-cli/
 
 ## Tech Stack
 
-- **Python 3.15+** with type hints throughout
+- **Python 3.11+** with type hints throughout
 - **[Typer](https://typer.tiangolo.com/)** - CLI framework with Rich integration
 - **[Rich](https://rich.readthedocs.io/)** - Terminal formatting, tables, panels
 - **[google-api-python-client](https://github.com/googleapis/google-api-python-client)** - Gmail API

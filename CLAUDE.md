@@ -3,7 +3,7 @@
 Auto-generated from all feature plans. Last updated: 2025-12-01
 
 ## Active Technologies
-- Python 3.15+ + typer (CLI), google-api-python-client (Gmail API), keyring (credential storage, account-specific keys), rich (terminal output)
+- Python 3.11+ + typer (CLI), google-api-python-client (Gmail API), keyring (credential storage, account-specific keys), rich (terminal output)
 - No local persistence: drafts and scheduled mails live in Gmail
 
 ## Project Structure
@@ -24,7 +24,7 @@ uv run pytest tests/
 
 ## Code Style
 
-Python 3.15+: Follow standard conventions
+Python 3.11+: Follow standard conventions
 
 ## Recent Changes
 - 006-email-schedule: Added Python 3.13+ (wie in Constitution definiert) + typer (CLI), google-api-python-client (Gmail API), python-dateutil (Zeit-Parsing)

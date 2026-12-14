@@ -26,7 +26,7 @@ class Email:
     body_html: str = ""
     snippet: str = ""
     labels: list[str] = field(default_factory=list)
-    attachments: list[Attachment] = field(default_factory=list)
+    attachments: list["Attachment"] = field(default_factory=list)
     is_read: bool = True
     message_id: str = ""
     references: list[str] = field(default_factory=list)
